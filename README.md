@@ -45,12 +45,12 @@ Total: **2,547** lines of code across **27** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-25 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -61,10 +61,6 @@ Total: **2,547** lines of code across **27** files in the top 5 languages.
 | [hexowl.exe](https://github.com/dece2183/hexowl/releases/download/v1.5.1/hexowl.exe) | 5.6 MiB | `other` |
 | [hexowl.pkg.tar.zst](https://github.com/dece2183/hexowl/releases/download/v1.5.1/hexowl.pkg.tar.zst) | 967.4 KiB | `other` |
 
-## Distribution status
-
-Reported by **3** distros on [repology.org](https://repology.org/project/hexowl). **3** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
-
 ## Improve this data
 
 Install metadata for hexowl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hexowl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -74,4 +70,4 @@ Install metadata for hexowl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:19:50Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:11:58Z._
